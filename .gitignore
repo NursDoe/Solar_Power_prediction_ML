@@ -1,0 +1,17 @@
+# Trained models
+models/
+*.pkl
+*.joblib
+
+# Results and generated outputs
+results/
+
+# Datasets
+data/
+
+# Python cache
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
