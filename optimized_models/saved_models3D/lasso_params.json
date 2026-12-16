@@ -1,0 +1,50 @@
+{
+  "dataset_sha256": "f0e18a11436cd035c2233f9a4d5ae360962f4ef450c2ca4995bdaa0d266c3fda",
+  "cv_boundaries": [
+    [
+      "2019-07-01 16:15:00",
+      "2020-02-21 09:00:00"
+    ],
+    [
+      "2020-02-21 09:15:00",
+      "2021-02-22 16:30:00"
+    ],
+    [
+      "2021-02-22 16:45:00",
+      "2022-02-12 09:30:00"
+    ]
+  ],
+  "best_cv_mae": 28.533174270020293,
+  "best_trial": 24,
+  "best_search_params": {
+    "alpha": 1.081185966530803e-06
+  },
+  "final_estimator_params": {
+    "alpha": 1.081185966530803e-06,
+    "copy_X": true,
+    "fit_intercept": true,
+    "max_iter": 20000,
+    "positive": false,
+    "precompute": false,
+    "random_state": null,
+    "selection": "cyclic",
+    "tol": 0.0001,
+    "warm_start": false
+  },
+  "fold_mae": [
+    29.496924261015675,
+    29.7277519828519,
+    26.374846566193305
+  ],
+  "fold_train_counts": [
+    9300,
+    19137,
+    34868
+  ],
+  "fold_validation_counts": [
+    9837,
+    15731,
+    15479
+  ],
+  "trial_count": 30
+}

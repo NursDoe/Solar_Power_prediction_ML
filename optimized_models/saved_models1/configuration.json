@@ -1,0 +1,35 @@
+{
+  "experiment": "A",
+  "dataset": 1,
+  "daytime_trained": false,
+  "features": [
+    "AC_power_kW",
+    "POA_irradiance_Wm2"
+  ],
+  "train_count": 81556,
+  "test_count": 34953,
+  "daytime_test_count": 27363,
+  "dataset_sha256": "849be61986b446d3eaab00feece10dc97df9c899133c4b49ff477cfd8518c5ca",
+  "cv_boundaries": [
+    [
+      "2019-07-01 16:15:00",
+      "2020-02-21 09:00:00"
+    ],
+    [
+      "2020-02-21 09:15:00",
+      "2021-02-22 16:30:00"
+    ],
+    [
+      "2021-02-22 16:45:00",
+      "2022-02-12 09:30:00"
+    ]
+  ],
+  "train_last": "2022-02-12 09:30:00",
+  "test_first": "2022-02-12 10:00:00",
+  "sklearn_version": "1.9.1",
+  "optuna_version": "5.1.0",
+  "svr_cv_training_sample_limit": 10000,
+  "cv_splits": 3,
+  "cv_purge": "target_timestamp < validation_start",
+  "seed": 42
+}

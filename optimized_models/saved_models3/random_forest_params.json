@@ -1,0 +1,63 @@
+{
+  "dataset_sha256": "f0e18a11436cd035c2233f9a4d5ae360962f4ef450c2ca4995bdaa0d266c3fda",
+  "cv_boundaries": [
+    [
+      "2019-07-01 16:15:00",
+      "2020-02-21 09:00:00"
+    ],
+    [
+      "2020-02-21 09:15:00",
+      "2021-02-22 16:30:00"
+    ],
+    [
+      "2021-02-22 16:45:00",
+      "2022-02-12 09:30:00"
+    ]
+  ],
+  "best_cv_mae": 14.633741087923008,
+  "best_trial": 18,
+  "best_search_params": {
+    "unlimited_depth": true,
+    "n_estimators": 350,
+    "min_samples_split": 12,
+    "min_samples_leaf": 5,
+    "max_features": 6,
+    "max_samples": 0.658066466893882
+  },
+  "final_estimator_params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_depth": null,
+    "max_features": 6,
+    "max_leaf_nodes": null,
+    "max_samples": 0.658066466893882,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 5,
+    "min_samples_split": 12,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 350,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "fold_mae": [
+    11.021901118012387,
+    18.273529530505325,
+    14.60579261525131
+  ],
+  "fold_train_counts": [
+    20388,
+    40777,
+    61166
+  ],
+  "fold_validation_counts": [
+    20389,
+    20389,
+    20389
+  ],
+  "trial_count": 30
+}

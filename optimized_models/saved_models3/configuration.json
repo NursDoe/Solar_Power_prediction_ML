@@ -1,0 +1,41 @@
+{
+  "experiment": "C",
+  "dataset": 3,
+  "daytime_trained": false,
+  "features": [
+    "AC_power_kW",
+    "POA_irradiance_Wm2",
+    "AC_power_lag_15",
+    "POA_lag_15",
+    "AC_power_lag_30",
+    "POA_lag_30",
+    "AC_power_lag_45",
+    "POA_lag_45"
+  ],
+  "train_count": 81556,
+  "test_count": 34953,
+  "daytime_test_count": 27363,
+  "dataset_sha256": "f0e18a11436cd035c2233f9a4d5ae360962f4ef450c2ca4995bdaa0d266c3fda",
+  "cv_boundaries": [
+    [
+      "2019-07-01 16:15:00",
+      "2020-02-21 09:00:00"
+    ],
+    [
+      "2020-02-21 09:15:00",
+      "2021-02-22 16:30:00"
+    ],
+    [
+      "2021-02-22 16:45:00",
+      "2022-02-12 09:30:00"
+    ]
+  ],
+  "train_last": "2022-02-12 09:30:00",
+  "test_first": "2022-02-12 10:00:00",
+  "sklearn_version": "1.9.1",
+  "optuna_version": "5.1.0",
+  "svr_cv_training_sample_limit": 10000,
+  "cv_splits": 3,
+  "cv_purge": "target_timestamp < validation_start",
+  "seed": 42
+}
