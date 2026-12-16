@@ -1,7 +1,5 @@
 # Trained models
-models/
-*.pkl
-*.joblib
+optimized_models/
 
 # Results and generated outputs
 results/
